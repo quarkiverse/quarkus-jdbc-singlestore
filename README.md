@@ -16,6 +16,7 @@ Each release is built and tested against one Quarkus version, one Java level, an
 
 | Extension | Quarkus | Java | SingleStore JDBC |
 | --- | --- | --- | --- |
+| 2.0.0 | 4.0.2.1 | 21 | 1.2.12 |
 | 1.6.0 | 3.40.1.2 | 21 | 1.2.12 |
 | 1.5.3 | 3.33.4.1 | 21 | 1.2.12 |
 | 1.5.0 – 1.5.2 | 3.33.2 – 3.33.4 | 17 | 1.2.11 – 1.2.12 |
@@ -26,7 +27,7 @@ Each release is built and tested against one Quarkus version, one Java level, an
 | 1.0.3 | 3.19.3 | 17 | 1.2.7 |
 | 1.0.0 – 1.0.2 | 3.15.1 | 17 | 1.2.5 |
 
-The current source on `main` targets Quarkus 4.0.0, Java 21, and SingleStore JDBC 1.2.12. That line is not released yet.
+Use 2.0.0 with Quarkus 4. Use 1.6.0 with Quarkus 3.40.
 
 ## Getting Started
 Add the following dependency in your pom.xml to get started,
